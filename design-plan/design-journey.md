@@ -20,14 +20,14 @@ Place all design journey images inside the "design-plan" folder and then link th
 ### Project (Milestone 1)
 > Which project will you add interactivity to enhance the site's functionality?
 
-Project (TODO: 1 or 2)
+Project 2
 
 
 ### Audience (Milestone 1)
 > Briefly explain your site's audience. (1-2 sentences)
 > Be specific and justify why this audience is a **cohesive** group.
 
-TODO: site's _cohesive_ audience
+My intended audience for this audience is residents nearby the Ithaca downtown area, more specifically less than a 45 minute drive away from Applefest. This includes but is not limited to college students that live in Ithaca (Cornell and Ithaca College and local Ithaca residents or families that live nearbyI. This intended audience is built on the idea that they have a background of the Ithaca area pertaining to transportation and the downtown Ithaca area. This group may have heard of the Ithaca commons and may have heard about Applefest before.
 
 
 ### Audience's Goals (Milestone 1)
@@ -35,9 +35,9 @@ TODO: site's _cohesive_ audience
 > Simply list each goal. No need to include the "Design Ideas and Choices", etc.
 > You may adjust the goals if necessary.
 
-- TODO: goal 1
-- TODO: goal 2
-- TODO: ...
+- Goal 1: Transportation to Applefest
+- Goal 2: Make the date and times of Applefest accessible
+- Goal 3: Explore food options at Applefest
 
 
 ## Interactivity Design (Milestone 1)
