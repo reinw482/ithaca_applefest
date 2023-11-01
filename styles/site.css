@@ -199,7 +199,7 @@ footer p {
     margin: 5px;
   }
   img.logo {
-    max-width: 50%;
+    max-width: 120px;
     margin: auto;
   }
   .cont {
@@ -217,4 +217,7 @@ footer p {
   h1.hfood {
     padding-top: 50%;
   }
+
+  /* Styling for Javascript Interactivity */
+
 }

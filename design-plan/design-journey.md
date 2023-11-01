@@ -47,9 +47,9 @@ My intended audience for this audience is residents nearby the Ithaca downtown a
 > Briefly explain each idea and provide a brief rationale for how the interactivity enhances the site's functionality for the audience. (1 sentence)
 > Note: You may find it easier to sketch for brainstorming. That's fine too. Do whatever you need to do to explore your ideas.
 
-- TODO: idea 1
-- TODO: idea 2
-- TODO: ...
+- Have the Applefest map enlarged to wide screen when clicked on. This would enhance functionality by making the map easier to view since some parts of the map are hard to read.
+- Allow users to click on images in the photo gallery and have them enlarged. This would serve to help them explore the food options at Applefest.
+- Have the sidebar enlarged when the user clicks on the date and time of apple fest. This would make the information more accessible.
 
 
 ### Interactivity Design Ideation (Milestone 1)
@@ -57,7 +57,9 @@ My intended audience for this audience is residents nearby the Ithaca downtown a
 > Sketch at least two iterations of the modal and at least two iterations of the hamburger menu interactivity.
 > Annotate each sketch explaining what happens when a user takes an action. (e.g. When user clicks this, something else appears.)
 
-TODO: design sketches
+1. Modal Ideation #1 ![Image](modal1.jpeg)
+2. Modal Ideation #2 ![Image](modal2.jpeg)
+3. Hamubrger menu ideation #1 and #2 ![Image](hamburg12.jpeg)
 
 
 ### Final Interactivity Design Sketches (Milestone 1)
@@ -69,19 +71,19 @@ TODO: design sketches
 
 **Modal design sketches:**
 
-TODO: final design sketch(es)
+
 
 **Hamburger drop-down navigation menu design sketches:**
 
-TODO: final design sketch(es)
-
+![Image](finalhamburg.jpeg)
+![Image](finalhumburg1.jpeg)
 
 ### Interactivity Rationale (Milestone 1)
 > Describe the purpose of your proposed interactivity.
 > Provide a brief rationale explaining how your proposed interactivity addresses the goals of your site's audience.
 > This should be about a paragraph. (2-4 sentences)
 
-TODO: design rationale
+I chose to add modal interactivity to the map of applefest in my parking and directions page. When the user clicks on the image of the applefest map, an enlarged version should appear. I did this because there are parts of text on the map that are hard to view and enlarging it would make it easier to see. For the hamburger menu, I chose to have the hamburger menu on the right and logo on the left. This menu would make the bar less crowded so visitors looking for important information like date and time can find it faster in a narrow design.
 
 
 ## Interactivity Implementation Plan (Milestone 1)
@@ -92,7 +94,7 @@ TODO: design rationale
 
 **Modal planning sketches:**
 
-TODO: planning sketch(es)
+![Image](planmodal.jpeg)
 
 **Hamburger drop-down navigation menu planning sketches:**
 
@@ -108,13 +110,15 @@ TODO: planning sketch(es)
 Open the modal:
 
 ```
-TODO: pseudocode
+When #pressed is clicked:
+remove .hidden to #largemap
 ```
 
 Close the modal:
 
 ```
-TODO: pseudocode
+When #closex is clicked:
+add .hidden to #largemap
 ```
 
 **Hamburger menu pseudocode:**
