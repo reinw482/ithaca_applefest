@@ -71,7 +71,7 @@ My intended audience for this audience is residents nearby the Ithaca downtown a
 
 **Modal design sketches:**
 
-TODO: design sketch(es)
+![Image](designmodal.jpeg)
 
 **Hamburger drop-down navigation menu design sketches:**
 
@@ -98,7 +98,8 @@ I chose to add modal interactivity to the map of applefest in my parking and dir
 
 **Hamburger drop-down navigation menu planning sketches:**
 
-TODO: planning sketch(es)
+![Image](hamplan.jpeg)
+![Image](hamplan1.jpeg)
 
 
 ### Interactivity Pseudocode Plan (Milestone 1)
@@ -117,7 +118,7 @@ remove .hidden to #largemap
 Close the modal:
 
 ```
-When #closex is clicked:
+When #close is clicked:
 add .hidden to #largemap
 ```
 
@@ -126,19 +127,33 @@ add .hidden to #largemap
 Pseudocode to show/hide (toggle) the navigation menu (narrow screens):
 
 ```
-TODO: pseudocode
+Add .hidden to #close
+Add .hidden to #menu
+
+When #bar is clicked:
+Remove .hidden from #menu
+
+When #close is clicked:
+Add .hidden to #menu
+Remove .hidden from #bar
 ```
 
 Pseudocode to hide the hamburger button and show the navigation bar when the window is resized too wide:
 
 ```
-TODO: pseudocode
+If window width > 700:
+Add .hidden to #bar
+Add .hidden to #close
+Remove .hidden from #menurow
 ```
 
 Pseudocode to show the hamburger button and hide the navigation menu when the window is resized too narrow:
 
 ```
-TODO: pseudocode
+Window resize function
+If window width < 700:
+Remove .hidden from #bar
+Add .hidden to #menurow
 ```
 
 
