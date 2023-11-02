@@ -71,7 +71,7 @@ My intended audience for this audience is residents nearby the Ithaca downtown a
 
 **Modal design sketches:**
 
-
+TODO: design sketch(es)
 
 **Hamburger drop-down navigation menu design sketches:**
 
