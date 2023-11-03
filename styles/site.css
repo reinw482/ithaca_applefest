@@ -218,6 +218,10 @@ footer p {
   font-size:90px;
 }
 
+#largemap {
+  position:absolute;
+}
+
 
 /* Media Queries */
 @media (max-width: 700px) {

@@ -95,6 +95,7 @@ I chose to add modal interactivity to the map of applefest in my parking and dir
 **Modal planning sketches:**
 
 ![Image](planmodal.jpeg)
+![Image](planmodal1.jpeg)
 
 **Hamburger drop-down navigation menu planning sketches:**
 
