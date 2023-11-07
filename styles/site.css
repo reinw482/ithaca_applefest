@@ -2,6 +2,7 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   color:#6d3535;
 }
+
 .centering {
   text-align: center;
   line-height: 2;
@@ -194,11 +195,14 @@ footer p {
   display: none !important;
 }
 
+.opaque{
+  opacity: 0.7;
+}
 #bar {
   color: #ffffff;
   background:none;
   position:absolute;
-  top:0;
+  top:30px;
   right:0;
   border:0;
   line-height:80px;
@@ -210,16 +214,42 @@ footer p {
   color: #ffffff;
   background:none;
   position:absolute;
-  top:0;
-  right:0;
+  top:30px;
+  right:10px;
   border:0;
   line-height:80px;
-  padding:30px 30px 1px 30px;
+  padding:50px 30px 1px 30px;
   font-size:90px;
 }
 
 #largemap {
   position:absolute;
+  max-width: 1150px;
+  margin-left: 55px;
+  top: 70px;
+  z-index: 3;
+}
+
+#xbutton {
+  color: #e40f0f;
+  background:none;
+  position:absolute;
+  top:30px;
+  right:45px;
+  bottom: 20px;
+  border: none;
+  line-height:60px;
+  font-size:100px;
+  z-index: 3;
+}
+
+#pressed {
+  border:none;
+  background:none;
+}
+
+.closemap {
+  position:relative;
 }
 
 
@@ -237,7 +267,7 @@ footer p {
   }
   img.logo {
     max-width: 120px;
-    margin: auto;
+    position: left;
   }
   .cont {
     flex-direction: column;

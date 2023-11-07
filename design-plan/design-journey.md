@@ -194,8 +194,8 @@ Mozilla for Javascript help
 ### Self-Reflection (Final Submission)
 > This was the first project in this class where you coded some JavaScript. What did you learn from this experience?
 
-I learned how to make a website interactive so users can 
-
+I learned how to make a website interactive so users can
+TODO: self-reflection
 
 > Take some time here to reflect on how much you've learned since you started this class. It's often easy to ignore our own progress. Take a moment and think about your accomplishments in this class. Hopefully you'll recognize that you've accomplished a lot and that you should be very proud of those accomplishments!
 
