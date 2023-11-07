@@ -164,7 +164,7 @@ Add .hidden to #menurow
 > Explain how your design effectively uses affordances, visibility, feedback, and familiarity.
 > Write a paragraph (3-5 sentences)
 
-TODO: interactivity rationale
+My design utilizes affordances incorporating the hover feature over links so that the user knows to click on a button/link. Additionally, the incorporation of buttons themselves afford the user to click on it. In terms of visibility, I have made my hamburger menu and close buttons white to contrast the navbar color and make it more visible to the user. Additionally the words close next to the close button on the modal and hamburger menu make it visible for the user to locate. I believe that my website provides good feedback for the user because when the user resizes the browser, a hamburger menu appears to direct the user to click it. When they do, the hamburger menu turns into a close button in order to signify to the user that they have successfully opened the menu. The same applies to the modal, as the close button appears. Finally, I chose unicode characters that reesmble common hamburger menus found on other websites and close buttons as those are familiar to users who see similar buttons when browsing other websites.
 
 
 ### Tell Us What to Grade (Final Submission)
@@ -173,26 +173,28 @@ TODO: interactivity rationale
 > Tell us where (what pages) we can find your interactivity and how to use it.
 > **We will only grade what you list here;** if it's not listed, we won't grade it.
 
-TODO: what should we grade
+1. Modal- Parking and Directions page. Click on the map to enlarge it
+2. Hamburger Menu- Click on any page and resize it to smaller than 700px so the hamburger appears
 
 
 ### Collaborators (Final Submission)
 > List any persons you collaborated with on this project.
 
-TODO: list your collaborators
+Myself
 
 
 ### Reference Resources (Final Submission)
 > Please cite any external resources you referenced in the creation of your project.
 > (i.e. W3Schools, StackOverflow, Mozilla, etc.)
 
-TODO: list reference resources
+StackOverflow for the unicode characters hamburger bar and close button
+Mozilla for Javascript help
 
 
 ### Self-Reflection (Final Submission)
 > This was the first project in this class where you coded some JavaScript. What did you learn from this experience?
 
-TODO: self-reflection
+I learned how to make a website interactive so users can 
 
 
 > Take some time here to reflect on how much you've learned since you started this class. It's often easy to ignore our own progress. Take a moment and think about your accomplishments in this class. Hopefully you'll recognize that you've accomplished a lot and that you should be very proud of those accomplishments!
