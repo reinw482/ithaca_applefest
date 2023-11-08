@@ -266,8 +266,7 @@ footer p {
     margin: 5px;
   }
   img.logo {
-    max-width: 120px;
-    position: left;
+    width: 120px;
   }
   .cont {
     flex-direction: column;

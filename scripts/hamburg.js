@@ -10,23 +10,23 @@ $("#bar").click(function() {
 
 $("#close").click(function() {
     $(".menurow").addClass("hidden")
-    $("#close").addClass("hidden");
-    $("#bar").removeClass("hidden");
+    $("#close").addClass("hidden")
+    $("#bar").removeClass("hidden")
 })
 
 if ($(window).width() > 700) {
     $(".menurow").removeClass("hidden")
-    $("#close").addClass("hidden");
-    $("#bar").addClass("hidden");
+    $("#close").addClass("hidden")
+    $("#bar").addClass("hidden")
 }
 
 $(window).resize(function() {
     if ($(window).width() < 700) {
-        $(".menurow").addClass("hidden");
-        $("#bar").removeClass("hidden");
+        $(".menurow").addClass("hidden")
+        $("#bar").removeClass("hidden")
     } else {
-        $(".menurow").removeClass("hidden");
-        $("#bar").addClass("hidden");
-        $("#close").addClass("hidden");
+        $(".menurow").removeClass("hidden")
+        $("#bar").addClass("hidden")
+        $("#close").addClass("hidden")
     }
 })

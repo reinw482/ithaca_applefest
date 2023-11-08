@@ -114,6 +114,7 @@ Open the modal:
 ```
 When #pressed is clicked:
 remove .hidden to #largemap
+add .opaque to #seethrough
 ```
 
 Close the modal:
@@ -121,6 +122,7 @@ Close the modal:
 ```
 When #close is clicked:
 add .hidden to #largemap
+remove .opaque to #seethrough
 ```
 
 **Hamburger menu pseudocode:**
@@ -128,13 +130,13 @@ add .hidden to #largemap
 Pseudocode to show/hide (toggle) the navigation menu (narrow screens):
 
 ```
-Add .hidden to #close
+Add .hidden to #xbutton
 Add .hidden to #menu
 
 When #bar is clicked:
-Remove .hidden from #menu
+Remove .hidden from #menurow
 
-When #close is clicked:
+When #xbutton is clicked:
 Add .hidden to #menu
 Remove .hidden from #bar
 ```
@@ -155,6 +157,11 @@ Window resize function
 If window width < 700:
 Remove .hidden from #bar
 Add .hidden to #menurow
+
+If window size > 700:
+Add .hidden to #bar
+Add .hidden to #close
+Remove .hidden from #menurow
 ```
 
 
@@ -164,7 +171,7 @@ Add .hidden to #menurow
 > Explain how your design effectively uses affordances, visibility, feedback, and familiarity.
 > Write a paragraph (3-5 sentences)
 
-My design utilizes affordances incorporating the hover feature over links so that the user knows to click on a button/link. Additionally, the incorporation of buttons themselves afford the user to click on it. In terms of visibility, I have made my hamburger menu and close buttons white to contrast the navbar color and make it more visible to the user. Additionally the words close next to the close button on the modal and hamburger menu make it visible for the user to locate. I believe that my website provides good feedback for the user because when the user resizes the browser, a hamburger menu appears to direct the user to click it. When they do, the hamburger menu turns into a close button in order to signify to the user that they have successfully opened the menu. The same applies to the modal, as the close button appears. Finally, I chose unicode characters that reesmble common hamburger menus found on other websites and close buttons as those are familiar to users who see similar buttons when browsing other websites.
+My design utilizes affordances incorporating the hover feature over links so that the user knows to click on a button/link. Additionally, the incorporation of buttons themselves afford the user to click on it. In terms of visibility, I have made my hamburger menu and close buttons white to contrast the navbar color and make it more visible to the user. Additionally the words close next to the close button on the modal and hamburger menu make it visible for the user to locate. I believe that my website provides good feedback for the user because when the user resizes the browser, a hamburger menu appears to direct the user to click it. When they do, the hamburger menu turns into a close button in order to signify to the user that they have successfully opened the menu. The same applies to the modal, as the close button appears. Finally, I chose unicode characters that resemble common hamburger menus found on other websites and close buttons as those are familiar to users who see similar buttons when browsing other websites.
 
 
 ### Tell Us What to Grade (Final Submission)
