@@ -173,7 +173,7 @@ My design utilizes affordances incorporating the hover feature over links so tha
 > Tell us where (what pages) we can find your interactivity and how to use it.
 > **We will only grade what you list here;** if it's not listed, we won't grade it.
 
-1. Modal- Parking and Directions page. Click on the map to enlarge it
+1. Modal- Parking and Directions page. Click on the map to enlarge it and the clsoe button to close it
 2. Hamburger Menu- Click on any page and resize it to smaller than 700px so the hamburger appears
 
 
@@ -194,9 +194,8 @@ Mozilla for Javascript help
 ### Self-Reflection (Final Submission)
 > This was the first project in this class where you coded some JavaScript. What did you learn from this experience?
 
-I learned how to make a website interactive so users can
-TODO: self-reflection
+I learned how to make a website interactive for visitors of my website. I learned how to code in interactive elements, especially the different states of interactivity. For example when each button is clicked the website enters different states and how to ensure that each click affects the correct parts of the website was important to learn. I felt as though I learned the importance of planning out the pseudocode before working as it really kept me on track for the actual code.
 
 > Take some time here to reflect on how much you've learned since you started this class. It's often easy to ignore our own progress. Take a moment and think about your accomplishments in this class. Hopefully you'll recognize that you've accomplished a lot and that you should be very proud of those accomplishments!
 
-TODO: self-reflection
+I feel as though I have picked up a lot of frontend experience since I have taken this class. I would definitely be able to code up my own website from scratch and it has given me the proper skills I need to build a portfolio. I feel accomplished especially after trial and error with javascript and making it work out in the end. Overall I feel satisfied with how much I have learned from these project based assignments.
