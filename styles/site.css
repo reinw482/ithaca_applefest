@@ -224,7 +224,7 @@ footer p {
 
 #largemap {
   position:absolute;
-  max-width: 1150px;
+  max-width: 90%;
   margin-left: 55px;
   top: 70px;
   z-index: 3;
@@ -235,8 +235,8 @@ footer p {
   background:none;
   position:absolute;
   top:30px;
-  right:45px;
-  bottom: 20px;
+  right:20px;
+  /* bottom: 20px; */
   border: none;
   line-height:70px;
   font-size:100px;

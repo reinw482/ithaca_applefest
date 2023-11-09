@@ -181,7 +181,7 @@ My design utilizes affordances incorporating the hover feature over links so tha
 > **We will only grade what you list here;** if it's not listed, we won't grade it.
 
 1. Modal- Parking and Directions page. Click on the map to enlarge it and the clsoe button to close it
-2. Hamburger Menu- Click on any page and resize it to smaller than 700px so the hamburger appears
+2. Hamburger Menu- Click on any page and resize it to smaller than 700px so the hamburger menu appears
 
 
 ### Collaborators (Final Submission)
