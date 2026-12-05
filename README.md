@@ -1,3 +1,6 @@
-# Project 3
+# Ithaca Applefest Website 
 
-**Submission Instructions:** Stage, commit, and push your changed files. Then complete the submission form.
+This is a custom HTML, CSS, and Javascript website created for the annual Applefest Festival held in Ithaca downtown NY.
+
+
+View the website here:
